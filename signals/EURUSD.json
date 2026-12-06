@@ -1,5 +1,5 @@
 {
-  "id": "20261206T024831Z-EURUSD-363b20",
+  "id": "20261206T112837Z-EURUSD-f313ab",
   "action": "WAIT",
   "symbol": "EURUSD",
   "timeframe": "H1",
@@ -9,5 +9,5 @@
   "strength": "0",
   "reason": "bridge error: 404 Client Error: Not Found for url: https://api.twelvedata.com/quote?symbol=EURUSD&apikey=b9fba0c8b7664b5a80c42108569f38c9",
   "risk": "data pipeline failure - treat as no signal",
-  "generated_at": "2026-12-06T02:48:31.887366+00:00"
+  "generated_at": "2026-12-06T11:28:37.671497+00:00"
 }
