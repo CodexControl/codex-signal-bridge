@@ -1,5 +1,5 @@
 {
-  "id": "20261216T195203Z-BTCUSDT-44dd5b",
+  "id": "20261217T011814Z-BTCUSDT-6bd53b",
   "action": "WAIT",
   "symbol": "BTCUSDT",
   "timeframe": "H1",
@@ -9,5 +9,5 @@
   "strength": "0",
   "reason": "bridge error: 404 Client Error: Not Found for url: https://api.twelvedata.com/quote?symbol=BTCUSDT&apikey=b9fba0c8b7664b5a80c42108569f38c9",
   "risk": "data pipeline failure - treat as no signal",
-  "generated_at": "2026-12-16T19:52:03.260748+00:00"
+  "generated_at": "2026-12-17T01:18:14.660544+00:00"
 }
