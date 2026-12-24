@@ -1,5 +1,5 @@
 {
-  "id": "20261224T070556Z-USDJPY-eeb94c",
+  "id": "20261224T145122Z-USDJPY-4b337b",
   "action": "WAIT",
   "symbol": "USDJPY",
   "timeframe": "H1",
@@ -9,5 +9,5 @@
   "strength": "0",
   "reason": "bridge error: 404 Client Error: Not Found for url: https://api.twelvedata.com/quote?symbol=USDJPY&apikey=b9fba0c8b7664b5a80c42108569f38c9",
   "risk": "data pipeline failure - treat as no signal",
-  "generated_at": "2026-12-24T07:05:56.984624+00:00"
+  "generated_at": "2026-12-24T14:51:22.221110+00:00"
 }
