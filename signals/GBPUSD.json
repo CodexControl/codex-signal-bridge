@@ -1,5 +1,5 @@
 {
-  "id": "20270101T001110Z-GBPUSD-0eb2f0",
+  "id": "20270101T065806Z-GBPUSD-c0a810",
   "action": "WAIT",
   "symbol": "GBPUSD",
   "timeframe": "H1",
@@ -9,5 +9,5 @@
   "strength": "0",
   "reason": "bridge error: 404 Client Error: Not Found for url: https://api.twelvedata.com/quote?symbol=GBPUSD&apikey=b9fba0c8b7664b5a80c42108569f38c9",
   "risk": "data pipeline failure - treat as no signal",
-  "generated_at": "2027-01-01T00:11:10.217818+00:00"
+  "generated_at": "2027-01-01T06:58:06.643439+00:00"
 }
